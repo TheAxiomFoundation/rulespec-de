@@ -1,7 +1,9 @@
 # rulespec-de — agent notes
 
-Germany federal tax-benefit encodings, dual-validated against EUROMOD (DE_2025)
-and GETTSIM (policy_date 2025-06-30). Read the org regime first:
+Germany federal tax-benefit encodings. The oracle lane targets EUROMOD (DE_2025)
+and GETTSIM (policy_date 2025-06-30); so far only the per-child amount in
+`de/statutes/estg/66.yaml` runs against both (README, "Oracle comparisons so
+far"). Read the org regime first:
 `gh issue view 39 --repo TheAxiomFoundation/.github`.
 
 ## Rules that bite

@@ -4,7 +4,7 @@
   "focus": "Germany federal tax-benefit surface: Einkommensteuer (income tax) with the splitting regime, Solidaritaetszuschlag, statutory social-insurance contributions (health, long-term care, pension, unemployment) with contribution ceilings and the Midijob transition band, Kindergeld, Kinderzuschlag, Buergergeld (SGB II), Wohngeld, and Elterngeld.",
   "purpose": "Household-level comparison-oracle and supporting-source references for Germany Axiom coverage. None of these are legal authority.",
   "oracle_scope": "A RuleSpec oracle must be an executable, pinned external calculator that accepts household-level inputs and returns household-level tax-benefit outputs comparable to Axiom outputs. Aggregate simulators, distributional reports, parameter documentation, and public model summaries are supporting references only, not oracles.",
-  "dual_oracle_note": "Germany is the first dual-oracle lane: every instrument in the shared surface is compared against BOTH oracles. Where the two oracles disagree with each other, the statute print adjudicates and the divergence is a finding against the losing model; where both agree against the Axiom encoding, the encoding is presumed wrong until the print says otherwise.",
+  "dual_oracle_note": "Germany is the first dual-oracle lane. The lane's goal is to compare each instrument in the shared surface against both oracles. Where the two oracles disagree with each other, the statute print adjudicates and the divergence is a finding against the losing model; where both agree against the Axiom encoding, the encoding is presumed wrong until the print says otherwise.",
   "oracles": [
     {
       "id": "euromod-de",
