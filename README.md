@@ -30,9 +30,10 @@ oracles. Where the two oracles disagree, the statute print adjudicates.
   count, and match each oracle on all 13 synthetic worker households, two of
   them with children. The suites do not compare the module's other rules.
 - **Pending:** the same suites list employee health, pension, unemployment and
-  long-term-care contributions and income tax with the solidarity surcharge,
-  but do not run them, because this repository does not yet have all the
-  modules those outputs need. No other module here has an oracle comparison.
+  long-term-care contributions and income tax with the solidarity surcharge.
+  These five outputs have no Axiom comparison, because this repository does
+  not yet have all the modules they need. No other module here has an oracle
+  comparison.
 - **Oracle against oracle:** the
   [EUROMOD–GETTSIM baseline](https://github.com/TheAxiomFoundation/axiom-oracles/blob/main/comparisons/de-worker-dual-oracle.yaml)
   runs no Axiom code. On the same 13 households it matches 66 of 78 amounts;
